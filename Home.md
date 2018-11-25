@@ -1,5 +1,7 @@
 ## MazeProblem wiki
 
+Challenge for Gentrack UK
+
 **Solving a maze**
 ------------------
 
